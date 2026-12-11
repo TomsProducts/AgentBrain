@@ -16,7 +16,6 @@ dist/
 .vite/
 
 # Environment
-.env
 !.env.example
 
 # macOS
@@ -26,9 +25,9 @@ dist/
 # IDE
 .idea/
 *.iml
-.vscode/
 *.swp
 *.swo
 
 # Docker
 *.pid
+config.bat
